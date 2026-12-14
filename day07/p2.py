@@ -1,3 +1,5 @@
+# I know
+# TODO: gaussian elimination might be interesting
 from pathlib import Path
 
 from z3 import Real, Solver
